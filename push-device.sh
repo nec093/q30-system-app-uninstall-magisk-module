@@ -1,0 +1,1 @@
+adb -s 0123456789ABCDEF push ./q30-system-app-uninstall-magisk-module.zip /mnt/sdcard/

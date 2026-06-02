@@ -1,0 +1,6 @@
+id=q30-system-app-uninstall-magisk-module
+name=Q30 System App Uninstall
+version=1.0.0
+versionCode=1
+author=nec093
+description=Q30ヘッドユニットにインストールされている不要なアプリを削除します
